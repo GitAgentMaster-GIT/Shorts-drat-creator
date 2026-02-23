@@ -1,0 +1,11 @@
+<Solution>
+  <Properties>
+    <Property Name="StartupProject" Value="MyShorts.API\MyShorts.API.csproj" />
+  </Properties>
+  <Project Path="MyShorts.API/MyShorts.API.csproj" />
+  <Project Path="MyShorts.Data/MyShorts.Data.csproj" />
+  <Project Path="MyShorts.ML/MyShorts.ML.csproj" />
+  <Project Path="MyShorts.Tests/MyShorts.Tests.csproj" />
+  <Project Path="MyShorts.Worker/MyShorts.Worker.csproj" />
+  <Project Path="Shorts drat creator.fsproj" />
+</Solution>

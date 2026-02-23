@@ -1,0 +1,6 @@
+@MyShorts.API_HostAddress = http://localhost:5296
+
+GET {{MyShorts.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,43 @@
+version: '3.8'
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: MyShorts.API/Dockerfile
+    ports:
+      - "8080:8080"
+    volumes:
+      - shorts-storage:/app/storage
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - Storage__VideoPath=/app/storage/videos
+      - Storage__ThumbnailPath=/app/storage/thumbnails
+      - Storage__DerivativePath=/app/storage/derivatives
+      - Storage__ModelPath=/app/storage/models
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  worker:
+    build:
+      context: .
+      dockerfile: MyShorts.Worker/Dockerfile
+    volumes:
+      - shorts-storage:/app/storage
+    environment:
+      - Storage__VideoPath=/app/storage/videos
+      - Storage__ThumbnailPath=/app/storage/thumbnails
+      - Storage__DerivativePath=/app/storage/derivatives
+      - Storage__ModelPath=/app/storage/models
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  shorts-storage:
+    driver: local

@@ -1,0 +1,75 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Shorts_drat_creator</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="WeatherForecast.fs" />
+    <Compile Include="Controllers/WeatherForecastController.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="MyShorts.MLPython\requirements.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include=".github\workflows\ci.yml" />
+    <None Include=".gitignore" />
+    <None Include="docker-compose.yml" />
+    <None Include="MyShorts.API\Controllers\AnalysisController.cs" />
+    <None Include="MyShorts.API\Controllers\BatchController.cs" />
+    <None Include="MyShorts.API\Controllers\DashboardController.cs" />
+    <None Include="MyShorts.API\Controllers\FeedbackController.cs" />
+    <None Include="MyShorts.API\Controllers\FilesController.cs" />
+    <None Include="MyShorts.API\Controllers\HealthController.cs" />
+    <None Include="MyShorts.API\Controllers\JobsController.cs" />
+    <None Include="MyShorts.API\Controllers\VideosController.cs" />
+    <None Include="MyShorts.API\Dockerfile" />
+    <None Include="MyShorts.API\DTOs\ApiDtos.cs" />
+    <None Include="MyShorts.Data\Entities\Derivative.cs" />
+    <None Include="MyShorts.Data\Entities\Feedback.cs" />
+    <None Include="MyShorts.Data\Entities\Job.cs" />
+    <None Include="MyShorts.Data\Entities\Label.cs" />
+    <None Include="MyShorts.Data\Entities\ModelVersion.cs" />
+    <None Include="MyShorts.Data\Entities\Video.cs" />
+    <None Include="MyShorts.Data\Repositories\DerivativeRepository.cs" />
+    <None Include="MyShorts.Data\Repositories\FeedbackRepository.cs" />
+    <None Include="MyShorts.Data\Repositories\JobRepository.cs" />
+    <None Include="MyShorts.Data\Repositories\LabelRepository.cs" />
+    <None Include="MyShorts.Data\Repositories\ModelVersionRepository.cs" />
+    <None Include="MyShorts.Data\Repositories\VideoRepository.cs" />
+    <None Include="MyShorts.Data\ShortsDbContext.cs" />
+    <None Include="MyShorts.Data\ShortsDbContextFactory.cs" />
+    <None Include="MyShorts.MLPython\README.md" />
+    <None Include="MyShorts.MLPython\train_tag_classifier.py" />
+    <None Include="MyShorts.ML\Interfaces\IInferenceServices.cs" />
+    <None Include="MyShorts.ML\Models\VideoAnalysisResult.cs" />
+    <None Include="MyShorts.ML\Models\VideoMetadata.cs" />
+    <None Include="MyShorts.ML\Services\FeedbackLearningService.cs" />
+    <None Include="MyShorts.ML\Services\HeuristicContentSafetyChecker.cs" />
+    <None Include="MyShorts.ML\Services\HeuristicHighlightDetector.cs" />
+    <None Include="MyShorts.ML\Services\HeuristicTagPredictor.cs" />
+    <None Include="MyShorts.ML\Services\HeuristicViralityScorer.cs" />
+    <None Include="MyShorts.ML\Services\OnnxModelRunner.cs" />
+    <None Include="MyShorts.ML\Services\VideoAnalyzer.cs" />
+    <None Include="MyShorts.Tests\Data\JobRepositoryTests.cs" />
+    <None Include="MyShorts.Tests\Data\VideoRepositoryTests.cs" />
+    <None Include="MyShorts.Tests\Helpers\TestDbFactory.cs" />
+    <None Include="MyShorts.Tests\Integration\ApiIntegrationTests.cs" />
+    <None Include="MyShorts.Tests\ML\FeedbackLearningServiceTests.cs" />
+    <None Include="MyShorts.Tests\ML\HeuristicHighlightDetectorTests.cs" />
+    <None Include="MyShorts.Tests\ML\HeuristicTagPredictorTests.cs" />
+    <None Include="MyShorts.Tests\ML\HeuristicViralityScorerTests.cs" />
+    <None Include="MyShorts.Tests\ML\VideoAnalyzerTests.cs" />
+    <None Include="MyShorts.Worker\Dockerfile" />
+    <None Include="MyShorts.Worker\Services\FFmpegService.cs" />
+    <None Include="MyShorts.Worker\Services\VideoProcessingPipeline.cs" />
+    <None Include="quickstart.ps1" />
+    <None Include="README.md" />
+    <None Include="storage\.gitkeep" />
+  </ItemGroup>
+
+</Project>
